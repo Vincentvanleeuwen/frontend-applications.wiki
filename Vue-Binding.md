@@ -36,6 +36,7 @@ v-model is used to bind the value of the element with a state within the element
 ```
 
 **:prop**
+
 You can give a prop to your child component by using the :prop directive. This is useful when you want to pass data from the parent to the child.
 ```jsx
   // Parent component
