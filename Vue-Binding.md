@@ -4,7 +4,6 @@ You can use v-bind to change values in the dom.
 For instance you can use v-bind:checked on a checkbox to change the value of checked being true or false.
 ```jsx
  <template>
-
    // todo.completed returns true or false
    <input type="checkbox" v-bind:checked="todo.completed" />
  </template>
