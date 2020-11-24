@@ -14,7 +14,7 @@ For instance you can use v-bind:checked on a checkbox to change the value of che
 v-model is used to bind the value of the element with a state within the element it's placed on. You can use it on an input to bind the value to a state you have created.
 ```jsx
  <template> 
-   <!-- use the toDoText state as v-model value-->
+   // use the toDoText state as v-model value
    <input type="text" v-model="toDoText"
  </template>
  <script>
