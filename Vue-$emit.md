@@ -9,8 +9,8 @@ Lets say you have a button, and you want to fire off an event once it's clicked.
 ```
 With $emit you can fire off an event that has been created in the parent component.
 ```jsx
-      name of $emitter
-              |      Add as many arguments as you want!
+      //name of $emitter
+              |      //Add as many arguments as you want!
               |      | 
               v      v
    $emit('add-todo', todo.id, todo.title)
@@ -22,8 +22,8 @@ In the parent component you will need to add a small bit of code to help direct 
 ```jsx
 // Parent component
 <template>
-                 name of $emitter
-                        |           Function that's been defined in methods
+               //name of $emitter
+                        |         //Function that's been defined in methods
                         |            |
                         v            v
  <ChildComponent v-on:add-todo="addToDo"/>
