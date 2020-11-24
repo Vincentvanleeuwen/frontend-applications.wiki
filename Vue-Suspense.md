@@ -24,7 +24,7 @@ Suspense can be written like so:
 </template>
 <script>
   // import vue onErrorCaptured lifecycle hook to send error to the Suspense
-  import { onErrorCaptured } from 'vue'
+  import { ref, onErrorCaptured } from 'vue'
   setup () {
     // Create error variable with no definition
     const err = ref(null);
@@ -42,3 +42,5 @@ Suspense can be written like so:
   }
 </script>
 ```
+
+This piece of simple code will make it really easy to implement different kind of loaders into your application.
