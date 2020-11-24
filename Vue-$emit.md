@@ -28,4 +28,13 @@ In the parent component you will need to add a small bit of code to help direct 
                         v            v
  <ChildComponent v-on:add-todo="addToDo"/>
 </template>
+<script> 
+ export default {
+   methods: {
+      addToDo(id, title) {
+          ...
+      }
+   }
+ }
+</script>
 ```
