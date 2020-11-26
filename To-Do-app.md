@@ -59,4 +59,4 @@ Code:
 
 Result:
 
-![Preview To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/media/todo.png)
+![Preview To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/public/media/todo.png)
