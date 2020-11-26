@@ -1,0 +1,12 @@
+Wiki part one: **[Functional Programming](https://github.com/Vincentvanleeuwen/functional-programming/wiki)**
+Wiki part two: **[Frontend Data](https://github.com/Vincentvanleeuwen/frontend-data/wiki)**
+
+**Process**
+ 
+* **[Slight Change to the Concept](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Slight-Change-to-the-Concept)**
+* **[Cleaning Data](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Cleaning-Data)**
+* **[Data Transformation](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Data-transformation)**
+ 
+**Vue**
+* **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions-&-Update)**
+* **[D3 Functions](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-functions)**
