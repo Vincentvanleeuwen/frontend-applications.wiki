@@ -5,6 +5,7 @@ Wiki part two: **[Frontend Data](https://github.com/Vincentvanleeuwen/frontend-d
  
 * **[Calculator App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Calculator-app)**
 * **[To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/To-Do-app)**
+* **[Coolest Component](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Coolest-Component)**
 
 **Vue**
 
