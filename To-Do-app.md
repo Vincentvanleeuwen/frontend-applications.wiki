@@ -52,3 +52,6 @@ For instance:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     </section>
 ```
+
+Result:
+![Preview To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/media/todo.png)
