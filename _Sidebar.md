@@ -3,10 +3,14 @@ Wiki part two: **[Frontend Data](https://github.com/Vincentvanleeuwen/frontend-d
 
 **Process**
  
-* **[Slight Change to the Concept](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Slight-Change-to-the-Concept)**
-* **[Cleaning Data](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Cleaning-Data)**
-* **[Data Transformation](https://github.com/Vincentvanleeuwen/frontend-data/wiki/Data-transformation)**
- 
+* **[Calculator App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Calculator-app)**
+* **[To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/To-Do-app)**
+
 **Vue**
-* **[D3 Transitions & Update ](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-Transitions-&-Update)**
-* **[D3 Functions](https://github.com/Vincentvanleeuwen/frontend-data/wiki/D3-functions)**
+
+* **[States & Props](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-States-&-Props)**
+* **[Binding](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Binding)**
+* **[$emit](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-$emit)**
+* **[Lifecycles](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Lifecycles)**
+* **[Suspense](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Suspense)**
+
