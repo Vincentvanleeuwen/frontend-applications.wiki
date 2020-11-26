@@ -52,7 +52,11 @@ For instance:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     </section>
 ```
-Code: [To Do List View](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/src/views/ToDoList.vue)
+Code: 
+[To Do List View](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/src/views/ToDoList.vue)
+
 [To Do Component](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/src/components/ToDo.vue)
+
 Result:
+
 ![Preview To Do App](https://github.com/Vincentvanleeuwen/frontend-applications/blob/main/media/todo.png)
