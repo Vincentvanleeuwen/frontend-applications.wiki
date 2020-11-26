@@ -1,11 +1,15 @@
 After I had created a simple calculator app, I wanted to challenge myself a little more by trying to make a to do application.
-In Vue, it's good practice to only get the data from your parent component. So I started by creating a little to do list to practise with and sent it to the child component.
+In Vue, it's good practice to only get the data from your parent component. So I started by creating a small data set and added a couple functions that are listening to the child component.
 ```jsx
 <template>
-  <ul id="todo-container">
-    // You can send your data as props to your child component. :items is what kind of name you're sending it with to your child component.
-    <ToDo :items="items"/>
-  </ul>
+  <section id="todo-container">
+        // For each todo in items, create a todo!
+        <ToDo v-for="todo in reverse(items)"
+          v-bind:key="todo.id"
+          v-bind:todo="todo"
+          v-on:remove-todo="removeToDo"
+          v-on:complete-edit="completeEdit"/>
+  </section>
 </template>
 ...
 data: () => {
@@ -17,6 +21,34 @@ data: () => {
       ]
     }
 },
-...
+methods: {
+  addToDo() {
+   ...
+  },
+  removeToDo() {
+   ...
+  }
+  completeEdit() {
+   ...
+  }
+}
+
 ```
 
+
+In our children component we can now use the $emit function of Vue to call for changes when an event has been fired.
+For instance:
+
+```jsx
+  <section class="option-container">
+      <font-awesome-icon :icon="editIcon"
+                         :style="{ zIndex: 10 }"
+                         @click="enableEditMode"/>
+      <font-awesome-icon :icon="deleteIcon"
+                         :style="{ zIndex: 10 }"
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                         // Emit a function to parent named "remove-todo" send todo.id as an attribute.
+                         @click="$emit('remove-todo', todo.id)"/>
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    </section>
+```
