@@ -13,4 +13,4 @@ Wiki part two: **[Frontend Data](https://github.com/Vincentvanleeuwen/frontend-d
 * **[$emit](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-$emit)**
 * **[Lifecycles](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Lifecycles)**
 * **[Suspense](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Suspense)**
-
+* **[Conclusion](https://github.com/Vincentvanleeuwen/frontend-applications/wiki/Vue-Conclusion)
